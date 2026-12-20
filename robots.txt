@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duylehong.github.io/learn-russian-app-ios/sitemap.xml
