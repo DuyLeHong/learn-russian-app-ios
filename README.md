@@ -10,7 +10,7 @@
 
 Learn Russian step by step, from the Cyrillic alphabet to real conversations. Every lesson, the dictionary and all recordings are in the app and work offline.
 
-Learn Russian: Words & Grammar is an iPhone and iPad app by developer Duy Le that teaches Russian from the Cyrillic alphabet up to level A2, with explanations in English or Vietnamese. It has 86 short lessons in 22 units, 16 grammar topics with 78 drills, 1,099 native-speaker phrases, 14 dialogues, ТРКИ/TORFL-style practice tests, 8 word games and a built-in dictionary of 58,825 Russian words with stress and all forms. It costs nothing to download, is supported by ads, has no in-app purchases and needs no account. The app has been on the App Store since 2018 and has many positive reviews.
+Learn Russian: Words & Grammar is an iPhone and iPad app by developer Duy Le that teaches Russian from the Cyrillic alphabet up to level A2, with explanations in English or Vietnamese. It has 86 short lessons in 22 units, 16 grammar topics with 78 drills, 1,099 native-speaker phrases, 14 dialogues, ТРКИ/TORFL-style practice tests, 8 word games and a built-in dictionary of 58,825 Russian words with stress and all forms. It costs nothing to download, has no in-app purchases and needs no account. The app has been on the App Store since 2018 and has many positive reviews.
 
 ### Features
 
@@ -48,7 +48,7 @@ Short version: [YouTube Shorts](https://youtube.com/shorts/Phy3bB5uK2w)
 
 Học tiếng Nga từng bước, từ bảng chữ cái Kirin đến hội thoại thật, với lời giải thích bằng tiếng Việt. Toàn bộ bài học, từ điển và bản ghi âm có sẵn trong app, dùng được khi không có mạng.
 
-Học tiếng Nga: Từ & Ngữ pháp là ứng dụng iPhone và iPad của nhà phát triển Duy Le, dạy tiếng Nga từ bảng chữ cái Kirin đến trình độ A2 với lời giải thích bằng tiếng Việt. Ứng dụng có 86 bài học ngắn trong 22 chủ đề, 16 chủ đề ngữ pháp với 78 bài luyện, 1.099 câu giao tiếp do người bản xứ đọc, 14 đoạn hội thoại, đề thi thử dạng ТРКИ/TORFL, 8 trò chơi từ vựng và từ điển 58.825 từ tiếng Nga có trọng âm và đủ các dạng. Tải về không mất phí, ứng dụng có quảng cáo, không có mua trong ứng dụng và không cần tài khoản. Ứng dụng có mặt trên App Store từ năm 2018 và nhận được rất nhiều đánh giá tích cực.
+Học tiếng Nga: Từ & Ngữ pháp là ứng dụng iPhone và iPad của nhà phát triển Duy Le, dạy tiếng Nga từ bảng chữ cái Kirin đến trình độ A2 với lời giải thích bằng tiếng Việt. Ứng dụng có 86 bài học ngắn trong 22 chủ đề, 16 chủ đề ngữ pháp với 78 bài luyện, 1.099 câu giao tiếp do người bản xứ đọc, 14 đoạn hội thoại, đề thi thử dạng ТРКИ/TORFL, 8 trò chơi từ vựng và từ điển 58.825 từ tiếng Nga có trọng âm và đủ các dạng. Tải về không mất phí, không có mua trong ứng dụng và không cần tài khoản. Ứng dụng có mặt trên App Store từ năm 2018 và nhận được rất nhiều đánh giá tích cực.
 
 ### Tính năng
 
